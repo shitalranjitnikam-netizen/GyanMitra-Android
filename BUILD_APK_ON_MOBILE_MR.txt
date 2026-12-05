@@ -1,0 +1,11 @@
+मोबाईलवरून APK तयार करण्यासाठी:
+1. GitHub खाते तयार करा/साइन इन करा.
+2. New repository तयार करा (उदा. GyanMitra-Android). Public किंवा Private निवडू शकता.
+3. या प्रकल्पाचा ZIP repo मध्ये upload करा. फाइलचे नाव GyanMitraAndroid_V6_4_Project.zip ठेवा.
+4. Add file > Create new file निवडा. फाइलचे नाव .github/workflows/build-apk.yml द्या.
+5. या प्रकल्पातील .github/workflows/build-apk.yml फाइलमधील संपूर्ण मजकूर कॉपी करून GitHub editor मध्ये paste करा आणि Commit changes करा.
+6. Actions tab > Build GyanMitra APK workflow > Run workflow निवडा. Push मुळे workflow आपोआपही सुरू होईल.
+7. Workflow हिरव्या टिकने पूर्ण झाल्यावर run उघडा. Artifacts विभागात GyanMitra-debug-APK डाउनलोड करा.
+8. ZIP extract करून app-debug.apk वर tap करा. Android ने विचारल्यास Chrome/Files साठी Install unknown apps परवानगी द्या. फक्त स्वतःच्या प्रकल्पाची APK install करा.
+
+टीप: GitHub Actions वापरण्यासाठी इंटरनेट व GitHub खाते आवश्यक. हा debug APK आहे; Play Store release APK नाही. APK compile आणि फोनवर install करून तपासल्यानंतरच तो प्रदर्शनात वापरा.
